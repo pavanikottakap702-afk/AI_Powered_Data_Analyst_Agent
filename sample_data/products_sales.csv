@@ -1,0 +1,27 @@
+Product_ID,Product_Name,Category,Price,Units_Sold,Revenue,Customer_Rating,Discount_Percent,Region
+P101,Ultra Wireless Headphones,Electronics,149.99,120,17998.80,4.6,10,North
+P102,Smart Fitness Watch,Electronics,199.50,85,16957.50,4.4,15,West
+P103,Ergonomic Office Chair,Furniture,289.00,45,13005.00,4.8,5,East
+P104,Organic Green Tea 100g,Groceries,12.50,340,4250.00,4.2,0,South
+P105,4K Ultra HD Monitor 27-inch,Electronics,349.99,60,20999.40,4.7,12,North
+P106,Stainless Steel Water Bottle,Fitness,24.99,210,5247.90,4.5,20,East
+P107,Bluetooth Mechanical Keyboard,Electronics,89.00,150,13350.00,4.3,8,South
+P108,Memory Foam Pillow,Furniture,39.99,,4598.85,4.1,10,West
+P109,Natural Protein Powder 1kg,Fitness,45.00,180,8100.00,4.6,15,North
+P110,Espresso Coffee Machine,Appliances,219.00,70,15330.00,4.5,10,East
+P111,USB-C Fast Charging Hub,Electronics,35.50,310,11005.00,4.3,5,North
+P112,Non-Stick Cookware Set,Appliances,129.00,95,12255.00,4.4,15,South
+P113,Air Purifier Pro,Appliances,189.99,110,20898.90,,25,West
+P114,Adjustable Standing Desk,Furniture,420.00,35,14700.00,4.9,10,East
+P115,Resistance Bands Set,Fitness,18.00,420,7560.00,4.2,0,North
+P116,Ceramic Dinnerware Set,Home & Kitchen,79.99,80,6399.20,4.0,10,South
+P117,Compact Robot Vacuum,Appliances,299.00,65,19435.00,4.5,20,West
+P118,Hydro Flask 32oz,Fitness,32.00,190,6080.00,4.7,5,North
+P119,Leather Laptop Backpack,Fashion,65.00,130,8450.00,4.4,15,East
+P120,Smart LED Light Bulbs 4-Pack,Electronics,42.99,240,10317.60,4.3,10,South
+P101,Ultra Wireless Headphones,Electronics,149.99,120,17998.80,4.6,10,North
+P121,Cast Iron Skillet 12-inch,Home & Kitchen,39.50,160,6320.00,4.8,0,East
+P122,Wireless Noise Cancelling Earbuds,Electronics,119.00,140,16660.00,4.6,12,West
+P123,Cold Brew Coffee Maker,Appliances,29.99,175,5248.25,4.3,5,South
+P124,Gourmet Dark Chocolate Box,Groceries,19.99,250,4997.50,4.7,0,North
+P125,Hard Shell Travel Suitcase,Fashion,159.00,55,8745.00,,10,West

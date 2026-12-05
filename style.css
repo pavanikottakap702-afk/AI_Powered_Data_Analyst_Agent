@@ -1,0 +1,242 @@
+/* Modern Sleek UI Styling for AI Data Analyst Agent */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Hero Header styling */
+.hero-container {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.12) 0%, rgba(168, 85, 247, 0.12) 50%, rgba(236, 72, 153, 0.08) 100%);
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    border-radius: 18px;
+    padding: 24px 30px;
+    margin-bottom: 24px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+}
+
+.hero-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #4F46E5 0%, #7C3AED 50%, #DB2777 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+    letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: #475569;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+/* Feature Badge Pills */
+.badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: rgba(99, 102, 241, 0.1);
+    color: #4F46E5;
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    margin-right: 8px;
+    margin-bottom: 6px;
+}
+
+/* Custom Metric Card */
+.metric-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+    border-color: #CBD5E1;
+}
+
+.metric-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748B;
+    margin-bottom: 6px;
+}
+
+.metric-value {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: #0F172A;
+    letter-spacing: -0.03em;
+}
+
+.metric-delta {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #10B981;
+    margin-top: 4px;
+}
+
+/* Insight Cards */
+.insight-card {
+    background: #FFFFFF;
+    border-left: 4px solid #6366F1;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    border-top: 1px solid #F1F5F9;
+    border-right: 1px solid #F1F5F9;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.insight-card.health { border-left-color: #10B981; }
+.insight-card.extremes { border-left-color: #F59E0B; }
+.insight-card.correlation { border-left-color: #6366F1; }
+.insight-card.category { border-left-color: #06B6D4; }
+.insight-card.anomaly { border-left-color: #EF4444; }
+.insight-card.distribution { border-left-color: #8B5CF6; }
+
+.insight-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.insight-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1E293B;
+}
+
+.insight-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 6px;
+    background: #F1F5F9;
+    color: #475569;
+}
+
+.insight-desc {
+    font-size: 0.92rem;
+    color: #475569;
+    line-height: 1.55;
+}
+
+/* AI Answer Box */
+.ai-answer-box {
+    background: linear-gradient(145deg, #F8FAFC 0%, #EEF2FF 100%);
+    border: 1px solid #C7D2FE;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 16px rgba(99, 102, 241, 0.06);
+}
+
+.ai-answer-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: #4338CA;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.ai-answer-text {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #1E1B4B;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.ai-meta-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    background: rgba(99, 102, 241, 0.1);
+    color: #3730A3;
+    padding: 4px 10px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+/* Recommendation alert banner */
+.recommend-banner {
+    background: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    border-radius: 12px;
+    padding: 12px 18px;
+    color: #1E40AF;
+    font-size: 0.92rem;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+/* Tab styling refinements */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+
+
+/* Additional Agentic AI Styling */
+.agent-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.agent-status-llm {
+    background: #ECFDF5;
+    color: #065F46;
+    border: 1px solid #A7F3D0;
+}
+
+.agent-status-offline {
+    background: #FFFBEB;
+    color: #92400E;
+    border: 1px solid #FDE68A;
+}
+
+.agent-trace-step {
+    border-left: 3px solid #6366F1;
+    background: #F8FAFC;
+    padding: 10px 14px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 8px;
+    font-size: 0.88rem;
+}
+
+.agent-name-tag {
+    font-weight: 700;
+    color: #4F46E5;
+    margin-right: 8px;
+}
