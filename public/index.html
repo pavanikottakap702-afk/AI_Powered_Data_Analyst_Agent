@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agentic AI Data Analyst &amp; Decision Support System</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .loader {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: #334155;
+      background: #f8fafc;
+      z-index: 1;
+      transition: opacity 0.3s ease;
+    }
+    .loader.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .spinner {
+      width: 36px;
+      height: 36px;
+      border: 3px solid #e2e8f0;
+      border-top-color: #2563eb;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    iframe {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      z-index: 2;
+    }
+    .direct-link {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 10;
+      background: rgba(15, 23, 42, 0.85);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 9999px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      backdrop-filter: blur(6px);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .direct-link:hover {
+      background: #1d4ed8;
+      transform: translateY(-1px);
+    }
+  </style>
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="spinner"></div>
+    <div>Loading Agentic AI Data Analyst...</div>
+  </div>
+
+  <iframe
+    id="streamlit-frame"
+    src="https://aipowereddataanalystagent-vrw7ee7uhp3crn9ryxpxfj.streamlit.app/?embed=true"
+    title="Agentic AI Data Analysis System"
+    allow="clipboard-read; clipboard-write"
+    onload="document.getElementById('loader').classList.add('hidden')"
+  ></iframe>
+
+  <a
+    class="direct-link"
+    href="https://aipowereddataanalystagent-vrw7ee7uhp3crn9ryxpxfj.streamlit.app/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Open Direct App ↗
+  </a>
+</body>
+</html>

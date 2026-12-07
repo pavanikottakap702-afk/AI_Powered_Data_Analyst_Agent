@@ -1,0 +1,13 @@
+# Exclude Streamlit Python backend from Vercel serverless detection
+app.py
+requirements.txt
+modules/
+sample_data/
+test_agent.py
+style.css
+README.md
+.env
+.env.*
+__pycache__/
+*.pyc
+scratch_key.png
